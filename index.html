@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0a">
+<title>سعر الذهب اليوم</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="dot" id="dot"></span>
+    <h1>سعر الذهب اليوم</h1>
+  </div>
+  <div class="stamp" id="stamp">جارٍ التحديث…</div>
+</header>
+
+<main>
+  <section class="hero card" id="hero">
+    <div class="hero-label">الأونصة العالمية · XAU/USD</div>
+    <div class="hero-price"><span class="cur">$</span><span id="ounce">—</span></div>
+    <div class="hero-sub">
+      <span id="ounceEgp">— جنيه</span>
+      <span class="chg" id="ounceChg"></span>
+    </div>
+    <div class="hero-foot">
+      <span id="ounceTime">—</span>
+    </div>
+  </section>
+
+  <div class="seg" role="tablist">
+    <button class="seg-btn on" data-cur="EGP" id="segEgp">بالجنيه</button>
+    <button class="seg-btn" data-cur="USD" id="segUsd">بالدولار</button>
+  </div>
+
+  <section class="card">
+    <div class="sec-head">
+      <h2>الجرام في مصر</h2>
+      <span class="muted" id="egpRate">—</span>
+    </div>
+    <ul class="rows" id="karatRows">
+      <li class="row"><span class="k">عيار ٢٤</span><span class="v" data-k="24">—</span></li>
+      <li class="row"><span class="k">عيار ٢١</span><span class="v" data-k="21">—</span></li>
+      <li class="row"><span class="k">عيار ١٨</span><span class="v" data-k="18">—</span></li>
+      <li class="row"><span class="k">الجنيه الذهب <small style="color:#8d8677;font-size:11px">· ٨ جم</small></span><span class="v" data-k="pound">—</span></li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <div class="sec-head">
+      <h2>الفضة</h2>
+      <span class="muted">XAG/USD</span>
+    </div>
+    <ul class="rows">
+      <li class="row"><span class="k">الأونصة</span><span class="v" id="silverOz">—</span></li>
+      <li class="row"><span class="k">الجرام</span><span class="v" id="silverG">—</span></li>
+    </ul>
+  </section>
+
+  <section class="note card">
+    <p id="note">الأسعار العالمية محوّلة بسعر صرف الدولار الرسمي. سوق الصاغة في مصر بيضيف مصنعية، فسعر المحل أعلى من الرقم ده.</p>
+    <p class="muted" id="src"><span class="nw">المصدر: gold-api.com</span> · <span class="nw">سعر الصرف: open.er-api.com</span></p>
+  </section>
+</main>
+
+<footer>
+  <span id="footTime">—</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
